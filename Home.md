@@ -6,5 +6,7 @@ You will find here some of the possibilites given by this library.
 
 # Summary
 If you are looking on how to get started, maybe you should look [here].
+
 You will find the imbricated menus [here].
+
 For more advanced custom event handler, this will be [there].
