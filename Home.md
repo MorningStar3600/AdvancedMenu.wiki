@@ -5,7 +5,7 @@ I developped this library for a school project. It is simple, yet very usefull w
 You will find here some of the possibilites given by this library.
 
 # Summary
-If you are looking on how to get started, maybe you should look [here].
+If you are looking on how to get started, maybe you should look [here](https://github.com/MorningStar3600/AdvancedMenu/wiki/Getting-Started).
 
 You will find the imbricated menus [here].
 
